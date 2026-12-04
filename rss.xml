@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PetsCare</title>
+    <link>https://your-username.github.io/petscare/</link>
+    <description>Free, vet-informed guides for happier, healthier pets. Training plans, nutrition advice, and honest product picks for dog, cat, and small-pet parents.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 04 Dec 2026 08:47:30 GMT</lastBuildDate>
+    <atom:link href="https://your-username.github.io/petscare/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>12 Symptoms You Should Never Wait to Call the Vet About</title>
+      <link>https://your-username.github.io/petscare/post-when-to-call-the-vet.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-when-to-call-the-vet.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Health</category>
+      <description>Most pet symptoms can wait for a morning appointment. These twelve cannot. Here is what counts as an emergency, what to say when you call, and what not to do on the way.</description>
+    </item>
+    <item>
+      <title>The 12-Week Puppy Training Plan Every New Owner Needs</title>
+      <link>https://your-username.github.io/petscare/post-12-week-puppy-training-plan.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-12-week-puppy-training-plan.html</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Training</category>
+      <description>A calm, week-by-week roadmap for the first three months home — potty training, recall, loose-leash walking, and the mistakes that make everything harder.</description>
+    </item>
+    <item>
+      <title>What to Feed Your Cat at Every Life Stage</title>
+      <link>https://your-username.github.io/petscare/post-what-to-feed-your-cat-life-stage.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-what-to-feed-your-cat-life-stage.html</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Nutrition</category>
+      <description>Kitten, adult, senior, and everything in between — how to choose a food, how much to feed, and the label claims that mean almost nothing.</description>
+    </item>
+    <item>
+      <title>10 Signs Your Dog Is Secretly Stressed (And What to Do)</title>
+      <link>https://your-username.github.io/petscare/post-signs-your-dog-is-stressed.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-signs-your-dog-is-stressed.html</guid>
+      <pubDate>Tue, 10 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Dogs</category>
+      <description>Dogs rarely announce that they are overwhelmed. They whisper it with their ears, their tail, and their tongue — if you know what to look for.</description>
+    </item>
+    <item>
+      <title>The Complete Beginner&apos;s Guide to Guinea Pigs</title>
+      <link>https://your-username.github.io/petscare/post-beginners-guide-to-guinea-pigs.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-beginners-guide-to-guinea-pigs.html</guid>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Small Pets</category>
+      <description>Cage size, companionship, vitamin C, and the daily routine that keeps guinea pigs healthy — everything the pet store does not tell you.</description>
+    </item>
+    <item>
+      <title>Why Indoor Cats Need Play — And 7 Games That Actually Work</title>
+      <link>https://your-username.github.io/petscare/post-indoor-cat-play-games.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-indoor-cat-play-games.html</guid>
+      <pubDate>Tue, 27 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Cats</category>
+      <description>Boredom is behind a surprising number of litter box problems, night yowling, and sibling squabbles. Here is how to play in a way that satisfies the hunt.</description>
+    </item>
+    <item>
+      <title>How Much Does a Dog Really Cost? A 2026 Breakdown</title>
+      <link>https://your-username.github.io/petscare/post-how-much-does-a-dog-cost.html</link>
+      <guid isPermaLink="true">https://your-username.github.io/petscare/post-how-much-does-a-dog-cost.html</guid>
+      <pubDate>Thu, 15 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Dogs</category>
+      <description>The first year is the expensive one, but the surprises come later. A realistic annual budget, what to insure, and where frugal owners should never cut.</description>
+    </item>
+  </channel>
+</rss>
